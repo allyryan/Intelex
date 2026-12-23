@@ -1,5 +1,9 @@
-/* Intelex - Unsafe Act or Condition */
-/* Keep all checkbox values in one vertical column */
+* ==========================================
+   Intelex - Unsafe Act or Condition
+   Three-column layout
+   ========================================== */
+
+/* 1. Keep all Ordered List values vertical */
 
 #HazEnergyWheel .group-item,
 #ContribuFactors .group-item,
@@ -12,24 +16,38 @@
     clear: both !important;
 }
 
-/* Use CSS Grid for the five-field area */
+/* 2. Create a three-column layout */
 
-.fieldarea-row:has(> #fld_HazEnergyWheel) {
+#FieldArea267 {
     display: grid !important;
-    grid-template-columns: 1fr 1fr !important;
-    column-gap: 30px;
-    align-items: start;
+    grid-template-columns: 1fr 1.2fr 1fr !important;
+    column-gap: 25px !important;
+    align-items: start !important;
 }
 
-/* Reset field positioning */
+/* 3. Allow fields from different Intelex rows
+      to participate in the same grid */
 
-.fieldarea-row:has(> #fld_HazEnergyWheel) > .field-wrapper {
+#FieldArea267 > .fieldarea-row {
+    display: contents !important;
+}
+
+/* 4. Reset positioning ONLY for the five
+      Ordered List fields */
+
+#fld_HazEnergyWheel,
+#fld_ContribuFactors,
+#fld_OperatioHazards,
+#fld_TInfrastructure,
+#fld_CoandSafeguards {
     float: none !important;
-    width: 100% !important;
     clear: none !important;
+    width: 100% !important;
+    display: block !important;
+    min-width: 0 !important;
 }
 
-/* Left column */
+/* 5. LEFT COLUMN */
 
 #fld_HazEnergyWheel {
     grid-column: 1;
@@ -46,14 +64,18 @@
     grid-row: 3;
 }
 
-/* Right column */
-
-#fld_TInfrastructure {
-    grid-column: 2;
-    grid-row: 1;
-}
+/* 6. MIDDLE COLUMN */
 
 #fld_OperatioHazards {
     grid-column: 2;
-    grid-row: 2;
+    grid-row: 1 / span 3;
 }
+
+/* 7. RIGHT COLUMN */
+
+#fld_TInfrastructure {
+    grid-column: 3;
+    grid-row: 1;
+}
+
+/* PPE visibility remains controlled by Intelex */
