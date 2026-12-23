@@ -79,3 +79,29 @@
 }
 
 /* PPE visibility remains controlled by Intelex */
+
+/* FORCE ALL FIVE LOOKUP LISTS INTO ONE COLUMN */
+
+#FieldArea267 #HazEnergyWheel .group,
+#FieldArea267 #ContribuFactors .group,
+#FieldArea267 #OperatioHazards .group,
+#FieldArea267 #TInfrastructure .group,
+#FieldArea267 #CoandSafeguards .group {
+    display: block !important;
+    column-count: 1 !important;
+    columns: 1 !important;
+}
+
+/* Override Intelex's two-column and three-column item widths */
+
+#FieldArea267 #HazEnergyWheel .group-item,
+#FieldArea267 #ContribuFactors .group-item,
+#FieldArea267 #OperatioHazards .group-item,
+#FieldArea267 #TInfrastructure .group-item,
+#FieldArea267 #CoandSafeguards .group-item {
+    float: none !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    clear: both !important;
+}
