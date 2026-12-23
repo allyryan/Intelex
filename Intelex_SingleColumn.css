@@ -1,5 +1,5 @@
 /* Intelex - Unsafe Act or Condition */
-/* Force five Ordered List fields into one column */
+/* Keep lookup values in a single vertical column */
 
 #HazEnergyWheel .group-item,
 #ContribuFactors .group-item,
@@ -11,15 +11,24 @@
     width: 100% !important;
     clear: both !important;
 }
-/* Stack the five field containers vertically */
+
+/* Left column */
 
 #fld_HazEnergyWheel,
-#fld_ContribuFactors,
-#fld_OperatioHazards,
-#fld_TInfrastructure,
-#fld_CoandSafeguards {
-    width: 100% !important;
-    float: none !important;
+#fld_CoandSafeguards,
+#fld_ContribuFactors {
+    width: 49.99% !important;
+    float: left !important;
+    clear: left !important;
     display: block !important;
-    clear: both !important;
+}
+
+/* Right column */
+
+#fld_TInfrastructure,
+#fld_OperatioHazards {
+    width: 49.99% !important;
+    float: right !important;
+    clear: right !important;
+    display: block !important;
 }
