@@ -1,0 +1,13 @@
+/* Intelex - Unsafe Act or Condition */
+/* Force five Ordered List fields into one column */
+
+#HazEnergyWheel .group-item,
+#ContribuFactors .group-item,
+#OperatioHazards .group-item,
+#TInfrastructure .group-item,
+#CoandSafeguards .group-item {
+    float: none !important;
+    display: block !important;
+    width: 100% !important;
+    clear: both !important;
+}
