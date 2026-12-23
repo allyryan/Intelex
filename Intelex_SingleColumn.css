@@ -1,39 +1,29 @@
-* ==========================================
-   Intelex - Unsafe Act or Condition
-   Three-column layout
+/* ==========================================
+   INTELEX - UNSAFE ACT OR CONDITION
+   Three-column layout for View and Edit
    ========================================== */
 
-/* 1. Keep all Ordered List values vertical */
 
-#HazEnergyWheel .group-item,
-#ContribuFactors .group-item,
-#OperatioHazards .group-item,
-#TInfrastructure .group-item,
-#CoandSafeguards .group-item {
-    float: none !important;
-    display: block !important;
-    width: 100% !important;
-    clear: both !important;
-}
+/* 1. CREATE THREE COLUMNS ON BOTH SCREENS */
 
-/* 2. Create a three-column layout */
-
-#FieldArea267 {
+#FieldArea267,
+#FieldArea269 {
     display: grid !important;
     grid-template-columns: 1fr 1.2fr 1fr !important;
     column-gap: 25px !important;
     align-items: start !important;
 }
 
-/* 3. Allow fields from different Intelex rows
-      to participate in the same grid */
 
-#FieldArea267 > .fieldarea-row {
+/* 2. REMOVE INTELEX'S ROW RESTRICTIONS */
+
+#FieldArea267 > .fieldarea-row,
+#FieldArea269 > .fieldarea-row {
     display: contents !important;
 }
 
-/* 4. Reset positioning ONLY for the five
-      Ordered List fields */
+
+/* 3. RESET THE FIVE FIELD CONTAINERS */
 
 #fld_HazEnergyWheel,
 #fld_ContribuFactors,
@@ -47,7 +37,38 @@
     min-width: 0 !important;
 }
 
-/* 5. LEFT COLUMN */
+
+/* 4. FORCE LOOKUP VALUES INTO ONE COLUMN
+      WORKS IN BOTH VIEW AND EDIT */
+
+#fld_HazEnergyWheel .group,
+#fld_ContribuFactors .group,
+#fld_OperatioHazards .group,
+#fld_TInfrastructure .group,
+#fld_CoandSafeguards .group {
+    display: block !important;
+    column-count: 1 !important;
+    columns: 1 !important;
+}
+
+
+/* 5. FORCE EACH CHECKBOX VALUE ONTO ITS OWN LINE */
+
+#fld_HazEnergyWheel .group-item,
+#fld_ContribuFactors .group-item,
+#fld_OperatioHazards .group-item,
+#fld_TInfrastructure .group-item,
+#fld_CoandSafeguards .group-item {
+    float: none !important;
+    clear: both !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+
+/* 6. LEFT COLUMN */
 
 #fld_HazEnergyWheel {
     grid-column: 1;
@@ -64,44 +85,35 @@
     grid-row: 3;
 }
 
-/* 6. MIDDLE COLUMN */
+
+/* 7. MIDDLE COLUMN */
 
 #fld_OperatioHazards {
     grid-column: 2;
     grid-row: 1 / span 3;
 }
 
-/* 7. RIGHT COLUMN */
+
+/* 8. RIGHT COLUMN */
 
 #fld_TInfrastructure {
     grid-column: 3;
     grid-row: 1;
 }
 
-/* PPE visibility remains controlled by Intelex */
 
-/* FORCE ALL FIVE LOOKUP LISTS INTO ONE COLUMN */
+/* 9. KEEP LONG LOOKUP VALUES READABLE */
 
-#FieldArea267 #HazEnergyWheel .group,
-#FieldArea267 #ContribuFactors .group,
-#FieldArea267 #OperatioHazards .group,
-#FieldArea267 #TInfrastructure .group,
-#FieldArea267 #CoandSafeguards .group {
-    display: block !important;
-    column-count: 1 !important;
-    columns: 1 !important;
+#fld_HazEnergyWheel .fieldarea-field,
+#fld_ContribuFactors .fieldarea-field,
+#fld_OperatioHazards .fieldarea-field,
+#fld_TInfrastructure .fieldarea-field,
+#fld_CoandSafeguards .fieldarea-field {
+    min-width: 0 !important;
+    overflow-wrap: break-word;
 }
 
-/* Override Intelex's two-column and three-column item widths */
 
-#FieldArea267 #HazEnergyWheel .group-item,
-#FieldArea267 #ContribuFactors .group-item,
-#FieldArea267 #OperatioHazards .group-item,
-#FieldArea267 #TInfrastructure .group-item,
-#FieldArea267 #CoandSafeguards .group-item {
-    float: none !important;
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    clear: both !important;
-}
+/* 10. PPE REMAINS CONTROLLED BY INTELEX */
+
+/* No display override is applied to PPE. */
