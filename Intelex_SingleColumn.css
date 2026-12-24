@@ -80,11 +80,6 @@
     grid-row: 2;
 }
 
-#fld_ContribuFactors {
-    grid-column: 1;
-    grid-row: 3;
-}
-
 
 /* 7. MIDDLE COLUMN */
 
@@ -99,6 +94,11 @@
 #fld_TInfrastructure {
     grid-column: 3;
     grid-row: 1;
+}
+
+#fld_ContribuFactors {
+    grid-column: 3;
+    grid-row: 2;
 }
 
 
