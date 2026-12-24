@@ -42,6 +42,7 @@
 /* 4. FORCE LOOKUP VALUES INTO ONE COLUMN
       WORKS IN BOTH VIEW AND EDIT */
 
+#fld_LSC .group,
 #fld_HazEnergyWheel .group,
 #fld_ContribuFactors .group,
 #fld_OperatioHazards .group,
@@ -55,6 +56,7 @@
 
 /* 5. FORCE EACH CHECKBOX VALUE ONTO ITS OWN LINE */
 
+#fld_LSC .group-item,
 #fld_HazEnergyWheel .group-item,
 #fld_ContribuFactors .group-item,
 #fld_OperatioHazards .group-item,
@@ -108,7 +110,7 @@
 
 
 /* 9. KEEP LONG LOOKUP VALUES READABLE */
-
+#fld_LSC .fieldarea-field,
 #fld_HazEnergyWheel .fieldarea-field,
 #fld_ContribuFactors .fieldarea-field,
 #fld_OperatioHazards .fieldarea-field,
