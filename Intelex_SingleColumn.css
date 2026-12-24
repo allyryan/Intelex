@@ -25,7 +25,6 @@
 
 /* 3. RESET THE FIVE FIELD CONTAINERS */
 
-#fld_LSC,
 #fld_HazEnergyWheel,
 #fld_ContribuFactors,
 #fld_OperatioHazards,
@@ -42,7 +41,6 @@
 /* 4. FORCE LOOKUP VALUES INTO ONE COLUMN
       WORKS IN BOTH VIEW AND EDIT */
 
-#fld_LSC .group,
 #fld_HazEnergyWheel .group,
 #fld_ContribuFactors .group,
 #fld_OperatioHazards .group,
@@ -56,7 +54,6 @@
 
 /* 5. FORCE EACH CHECKBOX VALUE ONTO ITS OWN LINE */
 
-#fld_LSC .group-item,
 #fld_HazEnergyWheel .group-item,
 #fld_ContribuFactors .group-item,
 #fld_OperatioHazards .group-item,
@@ -72,17 +69,18 @@
 
 
 /* 6. LEFT COLUMN */
-#fld_LSC {
+
+#fld_HazEnergyWheel {
     grid-column: 1;
     grid-row: 1;
 }
 
-#fld_HazEnergyWheel {
+#fld_CoandSafeguards {
     grid-column: 1;
     grid-row: 2;
 }
 
-#fld_CoandSafeguards {
+#fld_ContribuFactors {
     grid-column: 1;
     grid-row: 3;
 }
@@ -95,6 +93,7 @@
     grid-row: 1 / span 3;
 }
 
+
 /* 8. RIGHT COLUMN */
 
 #fld_TInfrastructure {
@@ -102,14 +101,9 @@
     grid-row: 1;
 }
 
-#fld_ContribuFactors {
-    grid-column: 3;
-    grid-row: 2;
-}
-
 
 /* 9. KEEP LONG LOOKUP VALUES READABLE */
-#fld_LSC .fieldarea-field,
+
 #fld_HazEnergyWheel .fieldarea-field,
 #fld_ContribuFactors .fieldarea-field,
 #fld_OperatioHazards .fieldarea-field,
@@ -118,13 +112,7 @@
     min-width: 0 !important;
     overflow-wrap: break-word;
 }
-/* Reduce unnecessary vertical gaps */
 
-#FieldArea267,
-#FieldArea269 {
-    row-gap: 10px !important;
-    align-content: start !important;
-}
 
 /* 10. PPE REMAINS CONTROLLED BY INTELEX */
 
