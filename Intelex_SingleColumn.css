@@ -25,6 +25,7 @@
 
 /* 3. RESET THE FIVE FIELD CONTAINERS */
 
+#fld_LSC,
 #fld_HazEnergyWheel,
 #fld_ContribuFactors,
 #fld_OperatioHazards,
@@ -69,15 +70,19 @@
 
 
 /* 6. LEFT COLUMN */
-
-#fld_HazEnergyWheel {
+#fld_LSC {
     grid-column: 1;
     grid-row: 1;
 }
 
-#fld_CoandSafeguards {
+#fld_HazEnergyWheel {
     grid-column: 1;
     grid-row: 2;
+}
+
+#fld_CoandSafeguards {
+    grid-column: 1;
+    grid-row: 3;
 }
 
 
